@@ -1,0 +1,39 @@
+.header {
+    display: flex;
+    height: 400px;
+    width: 50px;
+    font-size: 35px;
+}
+
+.oi {
+    display: flex;
+    font-size: 30px;
+    text-align: right;
+    align-items: center;
+}
+
+.habilidades {
+    display: flex;
+    font-size: 30px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.projetos {
+     display: flex;
+    font-size: 35px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contato {
+    display: flex;
+    font-size: 30px;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.cor {background-color: #ffffff;
+    color: #000000;
+}
